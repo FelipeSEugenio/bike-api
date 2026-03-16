@@ -3,7 +3,7 @@
 A simple REST API built with **Java** ☕ and **Spring Boot** 🍃 for managing bikes.  
 Created as a learning project to practice backend development and REST API design.
 
-> 🇧🇷 Versão em Português: [README.pt-br.md](./README.pt-br.md)
+> 🇧🇷 Versão em Português: [README.pt-br.md](h.md)
 
 ---
 
