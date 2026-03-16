@@ -1,4 +1,4 @@
-README.pt.md
+README.pt-br.md
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
